@@ -17,7 +17,7 @@ pipeline {
 
         stage('Run Test Cases') {
             steps {
-                bat 'python -m pytest'
+                bat '"C:\\Users\\Simoni Raghatate\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe" -m pytest'
             }
         }
 
