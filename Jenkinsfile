@@ -5,7 +5,7 @@ pipeline {
 
         stage('Pull Code') {
             steps {
-                git 'https://github.com/yourrepo/event-app.git'
+                git branch: 'main', url: 'https://github.com/Simoni123-create/event-app.git'
             }
         }
 
@@ -17,7 +17,7 @@ pipeline {
 
         stage('Run Test Cases') {
             steps {
-                bat 'pytest'
+                bat 'py -m pytest'
             }
         }
 
