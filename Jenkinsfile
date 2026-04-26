@@ -17,7 +17,7 @@ pipeline {
 
         stage('Run Test Cases') {
             steps {
-                bat 'py -m pytest'
+                bat 'python -m pytest'
             }
         }
 
