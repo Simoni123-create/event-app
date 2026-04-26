@@ -17,7 +17,7 @@ pipeline {
 
         stage('Run Test Cases') {
             steps {
-                bat '" C:\Users\Simoni Raghatate\AppData\Local\Python\pythoncore-3.14-64\python.exe" -m pytest'
+                bat 'docker run --rm event-app python -m pytest'
             }
         }
 
